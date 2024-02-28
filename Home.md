@@ -1,4 +1,4 @@
-(https://test.wo-da.de/EAMD.ucp/Components/com/DAL/EAM/layer5/VTE/2.4.2/src/assets/dal_signet.png)
+![](https://test.wo-da.de/EAMD.ucp/Components/com/DAL/EAM/layer5/VTE/2.4.2/src/assets/dal_signet.png)
 
 # Welcome to the DAL-os Open Source wiki!
 
