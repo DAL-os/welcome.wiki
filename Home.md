@@ -2,9 +2,9 @@
 
 # Welcome to the DAL-os Open Source wiki!
 
-[DAL-Identity](https://www.dal-identity.com/)
+##[DAL-Identity](https://www.dal-identity.com/)
 Your Identity under Your Control
 
-deliverd on to top of [Web4x](https://github.com/web4x/codingWeb4/wiki/Web-4.x-Home) Technology
+delivered on to top of [Web4x](https://github.com/web4x/codingWeb4/wiki/Web-4.x-Home) Technology
 
 # Web4Identiy
